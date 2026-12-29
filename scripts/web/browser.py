@@ -116,7 +116,7 @@ class Browser:
 
     def __init__(self, pw, env):
         device = dict(pw.devices[env.get("WEB_DEVICE", "iPhone 15")])
-        self.engine = device.pop("default_browser_type")
+        self.engine = env.get("WEB_ENGINE") or device.pop("default_browser_type")
         self.hosts = env.get("BLOCK_HOSTS", "").split()
         self.home = (urlsplit(env["WEB_URL"]).hostname or "").lower()
         self.events, self.pages, self.blocked_link = {}, [], False
