@@ -1,5 +1,13 @@
 # Changelog
 
+## Agent playbook fixes
+
+Every fix to a playbook, newest first: the date, the job, the model that was running, what failed, and what changed.
+
+- 2027-01-01 · repo-restructure · deepseek-v4.1-flash: initial folder-method structure created (AGENTS.md map, jobs/, toolbox/).
+
+## Project changelog
+
 ## Unreleased
 
 - **iOS testers work again**: AXe 2.3.0 (13 December), the tool that taps and types on the Simulator, refused taps on GitHub's runners, and the testers installed whatever version was the latest. AXe is now fixed at 2.2.0 ([scripts/ios/install_axe.sh](scripts/ios/install_axe.sh)), and `gh workflow run ios-check.yml` checks the iOS tools on a real Simulator with no model, for any AXe version.
@@ -103,3 +111,4 @@ The first tagged version: everything behind the [LocalSend, AnkiDroid and Flutte
 - **Claude Code plugin**: `/plugin marketplace add pierridotite/mobile-agent-testers` sets it up for your app.
 
 Already made a copy from the template? Take `.github/workflows/agent-testers.yml`, `scripts/`, `AGENT_BRIEF.md` and `personas.json` from this version.
+

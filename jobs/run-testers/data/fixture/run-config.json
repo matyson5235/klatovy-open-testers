@@ -1,0 +1,9 @@
+{
+  "workflow": "agent-testers.yml",
+  "inputs": {
+    "source_repo": "matyson5235/klatovy-open-2027",
+    "android_personas": "anna,malik",
+    "ios_personas": "clara,jonas"
+  },
+  "collect_script": "scripts/collect.sh"
+}
